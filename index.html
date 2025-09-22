@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rock Paper Scissors</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="query.css" />
+  </head>
+  <body>
+    <h1>
+      <span class="neon-cyan">ROCK</span> <span class="neon-pink">PAPER</span>
+      <span class="neon-cyan">SCISSORS</span>
+    </h1>
+
+    <div class="scoreboard">
+      <p class="score neon-cyan">Player: <span id="player-score">0</span></p>
+      <p class="score neon-pink">
+        Computer: <span id="computer-score">0</span>
+      </p>
+    </div>
+
+    <div class="choices">
+      <button data-choice="rock">
+        <img src="images/rock.png" alt="Rock hand" class="hand-icon" />
+        <span class="neon-cyan">ROCK</span>
+      </button>
+      <button data-choice="paper">
+        <img src="images/paper.png" alt="Paper hand" class="hand-icon" />
+        <span class="neon-pink">PAPER</span>
+      </button>
+      <button data-choice="scissors">
+        <img src="images/scissors.png" alt="Scissors hand" class="hand-icon" />
+        <span class="neon-cyan">SCISSORS</span>
+      </button>
+    </div>
+
+    <p id="result" class="neon-pink">Make your move!</p>
+
+    <button id="reset-btn">Reset Game</button>
+
+    <script src="script.js"></script>
+  </body>
+</html>

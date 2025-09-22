@@ -1,0 +1,99 @@
+/* === Reset === */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Segoe UI", sans-serif;
+  background-image: url("images/bc.jpg"); /* tmavé dřevo */
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  color: white;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 40px 20px;
+}
+
+/* === Nadpis === */
+h1 {
+  font-size: 3rem;
+  margin-bottom: 20px;
+  text-align: center;
+  font-weight: bold;
+}
+
+/* === Skóre === */
+.scoreboard {
+  display: flex;
+  gap: 40px;
+  background-color: rgba(0, 0, 0, 0.5);
+  padding: 12px 24px;
+  border-radius: 10px;
+  margin-bottom: 30px;
+}
+
+.scoreboard p {
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+/* === Výběr === */
+.choices {
+  display: flex;
+  gap: 40px;
+  justify-content: center;
+  margin-bottom: 30px;
+}
+
+button {
+  background-color: #696249;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: bold;
+  color: black;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 120px;
+}
+
+button:hover {
+  background-color: #343330;
+}
+
+.hand-icon {
+  width: 80px;
+  height: auto;
+  margin-bottom: 8px;
+}
+
+/* === Výsledek === */
+#result {
+  font-size: 1.4rem;
+  font-weight: bold;
+  margin-top: 20px;
+}
+
+#reset-btn {
+  margin-top: 20px;
+  padding: 10px 20px;
+  font-size: 1rem;
+  font-weight: bold;
+  background-color: #f5d76e;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  color: black;
+}
+
+#reset-btn:hover {
+  background-color: #ffe58f;
+}
